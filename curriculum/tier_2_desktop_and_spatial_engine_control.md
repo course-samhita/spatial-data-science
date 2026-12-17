@@ -7,7 +7,7 @@
 ---
 
 ## Who Should Attend (Target Audience)
-* **Final-Year Master's Students & Research Scholars** (Geoinformatics, Agriculture, Remote Sensing, Surveying, and Urban Informatics) aiming for Spatial Developer or Geospatial Engineer roles.
+* **Students & Research Scholars** (Geoinformatics, Agriculture, Remote Sensing, Surveying, and Urban Informatics) aiming for Spatial Developer or Geospatial Engineer roles.
 * **Senior Spatial Specialists & Cartographers** looking to automate multi-layer QGIS production, custom plugins, and batch map rendering.
 * **Spatial Database Administrators & Backend Engineers** designing high-performance PostgreSQL/PostGIS schemas and Spatial SQL pipelines.
 * **Remote Sensing & Drone Mapping Professionals** seeking automated feature extraction (buildings, roads, crop boundaries) using GeoAI segmentation models.

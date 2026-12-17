@@ -7,7 +7,7 @@
 ---
 
 ## Who Should Attend (Target Audience)
-* **Undergraduate & Postgraduate Students** (Geography, Geoinformatics, Agriculture, Environmental Science, Civil Engineering, Urban Planning, and Computer Science) building job-ready spatial coding skills.
+* **Students and research scholars** (Geography, Geoinformatics, Agriculture, Environmental Science, Civil Engineering, Urban Planning, and Computer Science) building job-ready spatial coding skills.
 * **Desktop Spatial Analysts & Technicians** (QGIS / ArcGIS users) looking to eliminate repetitive manual clicking with reproducible Python scripts.
 * **Domain Professionals & Researchers** in Agriculture, Agritech, Forestry, Water Resources, Telecom, and Disaster Management working with GPS tables, shapefiles, and satellite imagery (crop health monitoring, farm boundary mapping, irrigation, and soil data analysis).
 * **Data Analysts & Software Developers** entering the geospatial domain who need a solid mathematical and programmatic grasp of projections, vectors, and rasters.

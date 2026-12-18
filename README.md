@@ -46,6 +46,8 @@ Each tier is an intensive **30-hour hands-on module** that can be taken independ
 
 * **AI-Assisted Prototyping Without Lock-In:** Use AI coding assistants as productivity multipliers while retaining first-principles control over Coordinate Reference Systems (CRS), spatial indexing, and data validation.
 
+* **Auditable AI Over Black-Box Agents:** Rather than letting autonomous LLMs guess coordinate projections, spectral bands, or buffer units behind the scenes, our AI workflow uses natural language strictly for intent parsing—translating plain-English queries into inspectable, version-controlled JSON contracts. Every spatial calculation is then executed deterministically in GeoPandas, Rasterio, or PostGIS, ensuring results are repeatable, debuggable, and defensible in production.
+
 ## Repository Structure
 
 ```text

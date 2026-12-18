@@ -28,7 +28,7 @@
 | **Module 3** | **Distributed Big Data Analytics**  `Xarray`, `Dask`, `rioxarray` | 4 Hours | Building labeled multidimensional spatiotemporal data cubes and parallelizing out-of-core raster computations across multi-core clusters. | 
 | **Module 4** | **Enterprise Spatial Web Apps**  `GeoDjango`, `DRF-GIS` | 4 Hours | Architecting spatial ORMs, connecting PostGIS backends to web services, and deploying scalable GeoJSON REST APIs for web mapping clients. | 
 | **Module 5** | **Serverless Cloud Compute Engine**  `Google Earth Engine (ee)` | 9 Hours | Executing planetary-scale remote sensing workflows, extracting multi-year satellite time-series, and running cloud-based land-use change detection. | 
-| **Module 6** | **Spatial GenAI & Structured Queries**  `Langchain`, `geopandas`, `Rasterio`, `Spatial query` | 5 Hours | Use a local open-weight LLM to turn natural-language questions into validated JSON requests that PostGIS/GeoPandas execute deterministically. Test accuracy, study failure modes, and review AI-generated spatial code seeded with bugs. | 
+| **Module 6** | **Spatial GenAI & Structured Queries**  `Langchain`, `geopandas`, `Rasterio`, `Spatial query` | 5 Hours | Translate plain-English queries into strict JSON specs executed by deterministic Python/SQL code—keeping CRS, geometry, and spectral math transparent and reproducible instead of relying on black-box agents. | 
 
 ## Salient Features
 

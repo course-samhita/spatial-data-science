@@ -12,6 +12,7 @@
 * **Domain Professionals & Researchers** in Agriculture, Agritech, Forestry, Water Resources, Telecom, and Disaster Management working with GPS tables, shapefiles, and satellite imagery (crop health monitoring, farm boundary mapping, irrigation, and soil data analysis).
 * **Data Analysts & Software Developers** entering the geospatial domain who need a solid mathematical and programmatic grasp of projections, vectors, and rasters.
 * **Logistics & Supply Chain Analysts** working on GPS fleet tracking, hub-to-spoke distance calculations, and delivery zone mapping.
+* **Drone Operators & UAV Survey Engineers** transitioning from GUI-based flight/mapping software to Python scripts for processing GPS flight logs, orthomosaic boundaries, CRS/projection conversions, and basic multispectral band math (NDVI).
 
 ---
 

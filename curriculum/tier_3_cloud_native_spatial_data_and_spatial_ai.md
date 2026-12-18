@@ -1,4 +1,4 @@
-# Tier 3: Cloud Native Data and Spatial AI
+# Tier 3: Cloud Native Spatial Data and Spatial AI
 
 **Cloud-Native Geospatial (STAC/COG), Distributed Data Cubes, Google Earth Engine, and Agentic Spatial Coding**
 

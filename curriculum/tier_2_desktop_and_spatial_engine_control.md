@@ -12,6 +12,7 @@
 * **Spatial Database Administrators & Backend Engineers** designing high-performance PostgreSQL/PostGIS schemas and Spatial SQL pipelines.
 * **Remote Sensing & Drone Mapping Professionals** seeking automated feature extraction (buildings, roads, crop boundaries) using GeoAI segmentation models.
 * **Transportation, Navigation & Logistics Engineers** working on road network topology, Spatial SQL routing, and automated map production.
+* **Drone Engineers, UAV Mapping & Remote Sensing Professionals** automating heavy orthomosaic processing (GDAL), database ingestion (PostGIS), and zero-shot feature extraction (buildings, roads, crop canopies, defects) using GeoAI segmentation models (samgeo).
 
 ---
 

@@ -14,6 +14,7 @@
 
 * **Geospatial Software Engineers & Cloud Architects** building scalable web mapping APIs, STAC pipelines, and serverless raster tile services.
 
+* **Drone Analytics Engineers & UAV Platform Leads** scaling multi-terabyte orthomosaic archives into Cloud-Optimized GeoTIFFs (COGs), serving dynamic web tiles (TiTiler), running multi-date change detection, and building auditable NL-to-JSON queries over drone imagery.
 * **Earth Observation & Remote Sensing Scientists** processing planetary-scale satellite time-series on Google Earth Engine, Xarray, and Dask.
 
 * **AI/ML Engineers & Technical Leads** integrating Agentic Coding workflows, Spatial RAG, and autonomous LLM agents into geospatial products.

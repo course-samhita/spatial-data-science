@@ -59,7 +59,7 @@ Each tier is an intensive **30-hour hands-on module** that can be taken independ
 │   ├── tier_2_desktop_and_spatial_engine_control.md                         # Tier 2 syllabus (30 Hours)
 │   └── tier_3_cloud_native_spatial_engineering_and_spatial_ai.md            # Tier 3 syllabus (30 Hours)
 ├── notebook/
-│   └── plot_education_facilities.ipynb                                      # Fiona + Folium automation demo (single & batch runs)
+│   └── education_facilities.ipynb                                      # Fiona + Folium automation demo (single & batch runs)
 ├── prompts/
 │   ├── 01_initial_map.md                                                    # Seed prompt: plotting India dataset on Folium
 │   ├── 02_filter_region.md                                                  # Narrowing scope to a specific district/city

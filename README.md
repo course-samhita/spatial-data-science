@@ -38,7 +38,7 @@ Each tier is an intensive **30-hour hands-on module** that can be taken independ
 
 ## Program Highlights & Career Outcomes
 
-* **End-to-End Capstone Project:** Automate a complete spatial vector and raster analysis pipeline from raw GPS/CSV tables and multi-band satellite imagery all the way to zonal statistics and publication-ready cartographic outputs.
+* **Take-Home Capstone Project:** After the course, you receive a project brief and a shared open dataset. You build a complete spatial pipeline on your own time, from raw tables and vector data through to a publication-ready map, and submit it a week later. We evaluate your work against a published rubric.
 
 * **GitHub Portfolio Development:** Graduate with a structured, public GitHub repository showcasing clean, reproducible Jupyter Notebooks, modular Python scripts, and documented spatial data pipelines ready to share with recruiters and research labs.
 
@@ -91,6 +91,23 @@ python scripts/generate_district_map.py
 ```
 
 The script filters features programmatically, computes the exact geographic bounding box, adds toggleable Esri Light Gray and World Street layers, and exports a standalone interactive HTML map (`education_facilities_pune.html`).
+
+## Capstone Project
+
+The capstone is a take-home task, not a class exercise. You get the brief and the data at the end of the course, work on it independently, and submit after one week.
+
+**What you submit:** a GitHub repository with a Jupyter notebook, the interactive map or maps it generates, your prompts, and a README explaining your approach.
+
+**How it is evaluated:**
+
+* **Correctness:** the pipeline runs from start to finish and produces the required outputs.
+* **Verification:** you checked your results. That means confirming the coordinate reference system, comparing feature counts before and after each step, and handling missing or inconsistently spelled values.
+* **Reproducibility:** another person can rerun your work from the repository and get the same maps.
+* **Clarity:** your code and README explain what you did and why.
+
+Verification carries significant weight, because checking what the code produces is as important as writing it.
+
+The repository you submit becomes part of your public portfolio.
 
 ## About the Instructor
 

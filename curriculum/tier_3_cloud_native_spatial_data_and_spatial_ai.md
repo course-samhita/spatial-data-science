@@ -27,8 +27,9 @@
 | **Module 2** | **Cloud-Native Remote Sensing & Tiles**  `rio-tiler`, `titiler`, `COGs` | 4 Hours | Working with Cloud-Optimized GeoTIFFs (COGs), building serverless dynamic tile streaming services, and querying object-store raster data cubes on the fly. | 
 | **Module 3** | **Distributed Big Data Analytics**  `Xarray`, `Dask`, `rioxarray` | 4 Hours | Building labeled multidimensional spatiotemporal data cubes and parallelizing out-of-core raster computations across multi-core clusters. | 
 | **Module 4** | **Enterprise Spatial Web Apps**  `GeoDjango`, `DRF-GIS` | 4 Hours | Architecting spatial ORMs, connecting PostGIS backends to web services, and deploying scalable GeoJSON REST APIs for web mapping clients. | 
-| **Module 5** | **Serverless Cloud Compute Engine**  `Google Earth Engine (ee)` | 9 Hours | Executing planetary-scale remote sensing workflows, extracting multi-year satellite time-series, and running cloud-based land-use change detection. | 
-| **Module 6** | **Spatial GenAI & Structured Queries**  `Langchain`, `geopandas`, `Rasterio`, `Spatial query` | 5 Hours | Translate plain-English queries into strict JSON specs executed by deterministic Python/SQL code—keeping CRS, geometry, and spectral math transparent and reproducible instead of relying on black-box agents. | 
+| **Module 5** | **Serverless Cloud Compute Engine**  `Google Earth Engine (ee)` | 4 Hours | Running planetary-scale remote sensing workflows, extracting multi-year satellite time-series, and performing cloud-based land-use change detection. Free for the duration of training; commercial use requires a paid plan. | 
+| **Module 6** | **Open Cloud Compute & Open Satellite Archives**  `openEO`, `AWS Open Data` | 5 Hours | Building the same time-series and change-detection workflows with the open openEO standard and openly hosted satellite archives, then comparing effort, cost, and control against the proprietary approach. | 
+| **Module 7** | **Spatial GenAI & Structured Queries**  `Langchain`, `geopandas`, `Rasterio`, `Spatial query` | 5 Hours | Translate plain-English queries into strict JSON specs executed by deterministic Python/SQL code—keeping CRS, geometry, and spectral math transparent and reproducible instead of relying on black-box agents. | 
 
 ## Salient Features
 
